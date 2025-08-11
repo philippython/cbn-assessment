@@ -19,7 +19,8 @@ filtered_data = [
         "refNo": item["refNo"],
         "filesize": item["filesize"],
         "date": item["documentDate"],
-        "title": item["title"]
+        "title": item["title"],
+        "link" : item["link"]
     }
     for item in data
 ]

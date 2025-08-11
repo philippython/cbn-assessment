@@ -42,7 +42,7 @@ for item in data:
     with open(pdf_path, "wb") as f:
         f.write(pdf_response.content)
     print(f"Downloaded: {pdf_path}")
-        
+
 
 # Save updated JSON
 with open("cbn_circulars.json", "w", encoding="utf-8") as f:
